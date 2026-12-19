@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+    content="width=device-width,initial-scale=1,
+    maximum-scale=1,user-scalable=no,viewport-fit=cover">
+
+  <meta name="theme-color" content="#070a0b">
+
+  <title>Nightmare – The Forgotten Floor</title>
+</head>
+
+<body>
+
+  <div id="viewport"></div>
+
+  <div id="loading">
+    <div class="loading-content">
+      <div class="overline">BLACKWOOD MEDICAL CENTER</div>
+      <h1>NIGHTMARE</h1>
+      <div class="subtitle">THE FORGOTTEN FLOOR</div>
+
+      <div class="loading-track">
+        <div id="loading-fill"></div>
+      </div>
+
+      <p id="loading-text">Entering the hospital...</p>
+    </div>
+  </div>
+
+  <div id="screen" class="hidden">
+    <main id="page"></main>
+  </div>
+
+  <div id="hud" class="hidden">
+
+    <div id="vignette"></div>
+    <div id="damage"></div>
+    <div id="static"></div>
+
+    <div id="status">
+      <div id="location"></div>
+
+      <div class="meter-label">
+        <span>HEALTH</span>
+        <span id="health-text">100</span>
+      </div>
+
+      <div class="meter">
+        <div id="health-fill"></div>
+      </div>
+
+      <div class="meter-label">
+        <span>STAMINA</span>
+      </div>
+
+      <div class="meter">
+        <div id="stamina-fill"></div>
+      </div>
+
+      <div class="meter-label">
+        <span>FLASHLIGHT</span>
+        <span id="battery-text">100%</span>
+      </div>
+
+      <div class="meter">
+        <div id="battery-fill"></div>
+      </div>
+    </div>
+
+    <div id="objective"></div>
+
+    <div id="reticle"></div>
+
+    <div id="notice"></div>
+
+    <div id="warning"></div>
+
+    <div id="interaction"></div>
+
+    <div id="boss-status" class="hidden">
+      <div>THE EXPERIMENT</div>
+      <div id="boss-progress"></div>
+    </div>
+
+    <div id="subtitle"></div>
+
+  </div>
+
+  <div id="controls" class="hidden">
+
+    <div id="look-area"></div>
+
+    <div id="joystick">
+      <div id="joystick-ring"></div>
+      <div id="knob"></div>
+    </div>
+
+    <button id="pause" class="touch top-button">Ⅱ</button>
+
+    <button id="inventory" class="touch top-button">
+      BAG
+    </button>
+
+    <button id="flashlight" class="touch action">
+      LIGHT
+    </button>
+
+    <button id="interact" class="touch action">
+      USE
+    </button>
+
+    <button id="sprint" class="touch action">
+      RUN
+    </button>
+
+    <button id="crouch" class="touch action">
+      LOW
+    </button>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
